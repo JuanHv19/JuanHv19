@@ -1,16 +1,21 @@
-## Hi there 👋
+![Hi, I’m Juan Hervas. Front-End Development and Automation.](assets/header.svg)
 
-<!--
-**HeeyNoah/HeeyNoah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I’m a Systems Engineering student at **Universidad Tecnológica del Perú (UTP)**. I like working on the details that make a website easy to use. When someone books a lab, for example, I want them to see which time slots are free and what happens after they submit a request.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m currently learning **React** and looking for a **Front-End internship** where I can build responsive interfaces with a team.
+
+## Selected projects
+
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| [**Obsidian Games**](https://github.com/HeeyNoah/obsidian-games) | Browse games, adjust quantities in the cart and try a simulated checkout. | JavaScript, Thymeleaf, Spring Boot, MySQL |
+| [**UTPLabs**](https://github.com/HeeyNoah/utplabs) | Request a lab reservation, track its status and manage equipment loans. | HTML, CSS, JavaScript |
+| [**WhatsApp Survey Bot**](https://github.com/HeeyNoah/whatsapp-survey-bot) | Rate a service in chat and see the results in a Google Sheets dashboard. | JavaScript, Apps Script, Cloudflare Workers |
+
+## My toolkit
+
+**Front-End** &nbsp; `HTML5` `CSS Grid` `Flexbox` `JavaScript` `React basics`  
+**Data & automation** &nbsp; `SQL` `Google Apps Script` `Excel` `Power BI basics`  
+**Development** &nbsp; `Git` `GitHub` `VS Code` `Java` `Spring Boot`

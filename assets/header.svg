@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="252" viewBox="0 0 1060 252" role="img" aria-labelledby="title">
+<title id="title">Hi, I'm Juan Hervas. Front-End Development and Automation.</title>
+<defs>
+  <linearGradient id="night" x2="1" y2=".5">
+    <stop stop-color="#0a182d"/><stop offset=".6" stop-color="#12274c"/><stop offset="1" stop-color="#193a52"/>
+  </linearGradient>
+  <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#304775"/><stop offset="1" stop-color="#182b50"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#a4dcff" opacity=".32"/></pattern>
+</defs>
+<rect width="1060" height="252" rx="22" fill="url(#night)"/>
+<rect x="545" y="7" width="492" height="235" fill="url(#grid)"/>
+<g font-family="Inter,Segoe UI,Arial,Liberation Sans,sans-serif">
+  <text x="58" y="61" font-size="18" font-weight="700" letter-spacing="4" fill="#62ecce">HI, I’M</text>
+  <text x="54" y="144" font-size="79" font-weight="700" letter-spacing="-3" fill="#f4f9ff">Juan Hervas<tspan fill="#62ecce">.</tspan></text>
+  <text x="58" y="197" font-size="27" fill="#c6d9f1">Front-End Development &amp; Automation</text>
+</g>
+<g transform="translate(678 36)">
+  <rect x="7" y="9" width="286" height="174" rx="16" fill="#09132b" opacity=".45"/>
+  <rect width="286" height="174" rx="16" fill="url(#screen)" stroke="#7094c1" stroke-width="2"/>
+  <path d="M1 32H285" stroke="#6586b2"/>
+  <circle cx="18" cy="16" r="4" fill="#ff997a"/><circle cx="32" cy="16" r="4" fill="#ffdc92"/><circle cx="46" cy="16" r="4" fill="#6af0cf"/>
+  <path d="M93 16h114" stroke="#a0b8ec" stroke-opacity=".42" stroke-width="7" stroke-linecap="round"/>
+  <rect x="20" y="53" width="76" height="100" rx="8" fill="#142748"/>
+  <circle cx="58" cy="82" r="15" fill="none" stroke="#4d6897" stroke-width="7"/>
+  <path d="M58 67a15 15 0 1 1-15 15" fill="none" stroke="#66dfde" stroke-width="7" stroke-linecap="round"/>
+  <path d="M37 117h42m-42 14h26" stroke="#91a8d4" stroke-width="5" stroke-linecap="round"/>
+  <rect x="111" y="53" width="153" height="60" rx="8" fill="#122440"/>
+  <path d="M124 99l21-17 20 9 29-22 18 12 35-17" fill="none" stroke="#72e5d2" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="247" cy="64" r="5" fill="#9cfbe9"/>
+  <rect x="111" y="126" width="89" height="26" rx="6" fill="#5fedd1"/>
+  <path d="M139 139h32" stroke="#1e4e62" stroke-width="4" stroke-linecap="round"/>
+  <path d="M183 138l9 37 7-12 12 13 6-6-12-13 14-3z" fill="#fff" stroke="#112340" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<g transform="translate(621 74) rotate(-8 42 33)">
+  <rect width="84" height="66" rx="14" fill="#7868eb" stroke="#b0a5ff" stroke-width="2"/>
+  <path d="M27 22L15 33l12 11m30-22 12 11-12 11M47 16 37 50" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#86f5df"><path d="M984 144q2 21 20 23-18 2-20 23-3-21-21-23 18-2 21-23"/><path d="M645 176q2 13 14 15-12 2-14 15-2-13-14-15 12-2 14-15"/></g>
+</svg>
