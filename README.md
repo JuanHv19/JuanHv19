@@ -10,9 +10,9 @@ I’m currently learning **React** and looking for a **Front-End internship** wh
 
 | Project | What you can do | Built with |
 | :--- | :--- | :--- |
-| [**Obsidian Games**](https://github.com/HeeyNoah/obsidian-games) | Browse games, adjust quantities in the cart and try a simulated checkout. | JavaScript, Thymeleaf, Spring Boot, MySQL |
-| [**UTPLabs**](https://github.com/HeeyNoah/utplabs) | Request a lab reservation, track its status and manage equipment loans. | HTML, CSS, JavaScript |
-| [**WhatsApp Survey Bot**](https://github.com/HeeyNoah/whatsapp-survey-bot) | Rate a service in chat and see the results in a Google Sheets dashboard. | JavaScript, Apps Script, Cloudflare Workers |
+| [**Obsidian Games**](https://github.com/JuanHv19/obsidian-games) | Browse games, adjust quantities in the cart and try a simulated checkout. | JavaScript, Thymeleaf, Spring Boot, MySQL |
+| [**UTPLabs**](https://github.com/JuanHv19/utplabs) | Request a lab reservation, track its status and manage equipment loans. | HTML, CSS, JavaScript |
+| [**WhatsApp Survey Bot**](https://github.com/JuanHv19/whatsapp-survey-bot) | Rate a service in chat and see the results in a Google Sheets dashboard. | JavaScript, Apps Script, Cloudflare Workers |
 
 ## My toolkit
 
